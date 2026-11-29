@@ -1,0 +1,1 @@
+# lintang.uas.tl
